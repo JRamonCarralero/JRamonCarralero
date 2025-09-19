@@ -8,44 +8,44 @@
 <p>Actualmente sigo en formandome, con mucha hambre de código, buscando nuevos retos</p>
 
 <h2>Tecnologías</h2>
-<div style="width: 90%; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; justify-items: space-around; padding: 5px;">
-  <div>
+<ul>
+  <li>
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> HTML5
-  </div>
-  <div>
+  </li>
+  <li>
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> CSS3
-  </div>
-  <div>
+  </li>
+  <li>
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> JavaScript
-  </div>
-  <div>
+  </li>
+  <li>
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> TypeScript
-  </div>
-  <div>
+  </li>
+  <li>
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> Node.js
-  </div>
-  <div>
+  </li>
+  <li>
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> Express
-  </div>
-  <div>
+  </li>
+  <li>
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> Python
-  </div>
-  <div>
+  </li>
+  <li>
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> MongoDB
-  </div>
-  <div>
+  </li>
+  <li>
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> MySQL
-  </div>
-  <div>
+  </li>
+  <li>
     <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> Angular 20
-  </div>
-  <div>
+  </li>
+  <li>
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> React 19
-  </div>
-  <div>
+  </li>
+  <li>
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> Vue 3
-  </div>
-</div>
+  </li>
+</ul>
 
 <h2>Actualidad</h2>
 <p>En la actualidad estoy colaborando en una aplicación para una asociación de reparto de alimentos a personas necesitadas, utilizando Nest.js para el backend, React para el frontend y MySQL como base de datos</p>
