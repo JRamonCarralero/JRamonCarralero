@@ -8,7 +8,7 @@
 <p>Actualmente sigo en formandome, con mucha hambre de código, buscando nuevos retos</p>
 
 <h2>Tecnologías</h2>
-<ul>
+<ul style="display: grid; grid-columns-template: repeat(3, 1fr); place-items: center">
   <li>
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> HTML5
   </li>
@@ -36,10 +36,6 @@
   <li>
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> MySQL
   </li>
-</ul>
-
-<h2>Frameworks con los que he trabajado</h2>
-<ul>
   <li>
     <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> Angular 20
   </li>
