@@ -8,7 +8,7 @@
 <p>Actualmente sigo en formandome, con mucha hambre de código, buscando nuevos retos</p>
 
 <h2>Tecnologías</h2>
-<ul style="display: grid; grid-columns-template: repeat(3, 1fr); place-items: center">
+<ul>
   <li>
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> HTML5
   </li>
@@ -54,6 +54,14 @@
 <h2>Contáctame</h2>
 <a href="[https://linkedin.com/in/pepe](https://www.linkedin.com/in/jos%C3%A9-ram%C3%B3n-carralero-garc%C3%ADa-75381b208/)" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="JRamonCarralero" height="30" width="40" /></a>
 
+<style>
+  ul {
+    list-style-type: none;
+    display: grid;
+    grid-columns-template: repeat(3, 1fr);
+    place-items: center;
+  }
+</style>
 
 <!--
 **JRamonCarralero/JRamonCarralero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
