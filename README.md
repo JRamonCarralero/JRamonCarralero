@@ -5,7 +5,7 @@
 <p>En 2011 terminé la Formación Profesional de grado superior DAI (Desarrollador de Aplicaciones Informáticas)</p>
 <p>Trabajé como desarrollador full stack desde 2012 a 2017, trabajando principalmente con los lenguajes Python, Javascript, HTML y CSS. </p>
 <p>En enero de 2025 comencé un bootcamp de Desarrollo Web, el cuál terminé, para actualizar conocimientos y volver al sector.</p>
-<p>Actualmente sigo en formandome, con mucha hambre de código, buscando nuevos retos</p>
+<p>Actualmente trabajando como programador Full-Stack con Go y Angular, aunque con un perfil más BackEnd.</p>
 
 <h2>Tecnologías</h2>
 <ul>
@@ -28,7 +28,13 @@
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> Express
   </li>
   <li>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original-wordmark.svg" /> Nest
+  </li>
+  <li>
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> Python
+  </li>
+  <li>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" /> Go
   </li>
   <li>
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> MongoDB
